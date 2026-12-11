@@ -1,5 +1,7 @@
 # Wedding Pages
 
+This project has been updated from PHP to React to acommodate what I've learned in my recent full-stack bootcamp and to keep up with them market. 
+
 I started this project on CodePen a few months ago to be able to have complete control over the website that my fiance and I will send out for all of the information for our upcoming nuptials. The inclusive wedding website I originally used had templates for wedding webpages that weren't incredibly customizable. I wanted to challenge myself to build something that contained every aspect of a site that I desired.
 
 ## How this project has improved my developer skills
