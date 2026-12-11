@@ -1,0 +1,207 @@
+:root {
+  --her-color: #f7cd92;
+  --his-color: #070b42;
+  --their-color: #ad531a;
+}
+
+/*life savers font*/
+.life-savers-regular {
+  font-family: "Life Savers", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.life-savers-bold {
+  font-family: "Life Savers", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+/*Ysabeau*/
+.ysabeau {
+  font-family: "Ysabeau", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.life-savers-extrabold {
+  font-family: "Life Savers", serif;
+  font-weight: 800;
+  font-style: normal;
+}
+
+/*body details*/
+body {
+  margin: 0;
+  font-family: Ysabeau, sans-serif;
+}
+
+.theme-wrapper {
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+}
+
+.theme-wrapper::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: var(--background-image);
+  background-repeat: repeat;
+  background-size: 150px auto;
+  opacity: 0.5;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/*theme buttons*/
+.themes {
+  display: flex;
+  justify-content: right;
+  gap: 5px;
+}
+
+.theme-button {
+  border-radius: 5px;
+  padding: 5px 10px;
+  color: white;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+  font-family: "Ysabeau";
+  font-weight: bold;
+  margin: 5px;
+}
+
+/* His - dark charcoal */
+.his-theme {
+  background-color: var(--his-color);
+}
+
+/* Hers - soft blue */
+.her-theme {
+  background-color: var(--her-color);
+}
+
+/* Theirs - white */
+.their-theme {
+  background-color: cream;
+  color: var(--his-color);
+}
+
+.theme-button:hover {
+  box-shadow: 3px 5px 7px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
+
+/*head with title and nav bar*/
+header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  white-space: nowrap;
+  padding: 40px 0 40px;
+}
+
+header h1 {
+  font-size: 3rem;
+  font-family: Life Savers;
+  color: var(--text);
+  padding: 0 30px 0;
+  margin: 0;
+  font-weight: normal;
+}
+
+/*date under header*/
+.date {
+  display: flex;
+}
+.date h2 {
+  margin: auto 10px;
+}
+.date p {
+  font-size: 2em;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0 15% 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  border-bottom: 1px solid var(--accent);
+}
+nav li {
+  margin: 0 6% 14px;
+  font-family: Ysabeau;
+}
+nav li a {
+  text-decoration: none;
+  color: var(--accent);
+  font-size: 1.25em;
+}
+nav a:hover {
+  font-weight: bold;
+}
+
+.about-tab {
+  font-weight: bold;
+}
+
+/*main*/
+/*location*/
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+address {
+  display: block;
+  justify-content: center;
+  text-align: center;
+  padding: 20px 0 20px;
+}
+
+/*timeline*/
+.timeline {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 0 15% 0;
+}
+.timeline div {
+  display: flex;
+  align-items: center;
+  border-top: 1px dashed var(--accent);
+  padding: 20px 0 20px;
+}
+.timeline h5 {
+  padding: 0 50px 0;
+  font-size: 1.3rem;
+}
+.timeline p {
+  padding: 0 20px 0;
+}
+.timeline h5 {
+  white-space: nowrap;
+}
+.timeline p {
+  width: 75%;
+}
+.reception {
+  border-bottom: 1px dashed var(--accent);
+}
+
+/*footer*/
+footer {
+  text-align: right;
+  color: white;
+  padding: 30px 15px 5px;
+}
+
+@media (min-width: 800px) {
+  .header-fun h1 {
+    font-size: 5rem;
+  }
+}
