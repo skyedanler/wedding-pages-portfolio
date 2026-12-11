@@ -8,7 +8,7 @@ const THEMES = {
     backgroundImage: 'url("/images/their-background.svg")',
   },
   his: {
-    background: "#c9e2ff",
+    background: "#d9e7fc",
     text: "#a3650d",
     accent: "#bf760f",
     backgroundImage: 'url("/images/his-background.svg")',
