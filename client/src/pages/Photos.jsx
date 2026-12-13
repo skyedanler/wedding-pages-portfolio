@@ -16,9 +16,10 @@ function Photos() {
         {photos.map((photo) => (
           <img
             key={photo.id}
-            src={photo.img}
+            src={photo.thumbnail}
             alt={photo.alt}
             onClick={() => handleClick(photo)}
+            loading="lazy"
           />
         ))}
       </div>
